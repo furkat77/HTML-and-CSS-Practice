@@ -1,0 +1,93 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+
+}
+
+html {
+  font-size:64%;
+
+}
+
+body {
+  background-color: #F4D04E;
+  
+
+
+
+  .container_main {
+    margin: auto;
+    background-color: white;
+    width: 38.4rem;
+    padding-top: 24px;
+    border-radius: 2rem;
+    transform: translateY(25%);
+
+    
+    
+
+
+    .image-section {
+      margin: auto;
+      width: fit-content;
+      img {
+        height:20rem;
+        border-radius: 2rem;
+      }
+    }
+
+    .text-section{
+      padding:24px;
+      display: flex;
+      flex-direction:column;
+      gap: 20px;
+
+
+      .text-container {
+        
+        
+        p:not(:last-child){
+          
+          background-color: #F4D04E;
+          width: fit-content;
+          padding: 8px 12px;
+          border-radius: 4px;
+          font-weight: bold;
+          font-size: 12px;
+          margin-bottom: 15px;
+          font-family: "Figtree", sans-serif;
+
+        }
+        
+        }
+      }
+    }
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 400px) {
+  /* Styles for small phones */
+  .container_main {
+    width: 32.7rem;
+    padding: 0px 24px;
+    .image-section {
+      img {
+        width: 279px;
+      }
+    }
+
+  }
+}
+
+
+
+
